@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IronFlow — Ejercicios</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Barra fija / menú -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="logo">
+        <a style="color: red;" href="#top">IronFlow</a>
+      </div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#chest">Pecho</a></li>
+          <li><a href="#back">Espalda</a></li>
+          <li><a href="#legs">Piernas</a></li>
+          <li><a href="#shoulders">Hombros</a></li>
+          <li><a href="#biceps">Bíceps</a></li>
+          <li><a href="#triceps">Tríceps</a></li>
+          <li><a href="#abs">Abdomen</a></li>
+          <li><a href="#glutes">Glúteos</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu">
+        ☰
+      </button>
+    </div>
+
+    <!-- Menú móvil -->
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <ul>
+        <li><a href="#chest">Pecho</a></li>
+        <li><a href="#back">Espalda</a></li>
+        <li><a href="#legs">Piernas</a></li>
+        <li><a href="#shoulders">Hombros</a></li>
+        <li><a href="#biceps">Bíceps</a></li>
+        <li><a href="#triceps">Tríceps</a></li>
+        <li><a href="#abs">Abdomen</a></li>
+        <li><a href="#glutes">Glúteos</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero con parallax -->
+  <section class="parallax hero" aria-label="Sección principal">
+    <div class="overlay">
+      <div style="display: flex;" class="container hero-content">
+        <div style="flex:1;">
+          <p style="font-family: 'Bebas Neue', sans-serif; font-size: 175px; margin:0;font-weight: bold;">IronFlow</p>
+          <p style="font-size:24px;font-family:'Times New Roman', Times, serif; margin-top:20px;text-align: justify;font-style: italic;">“El dolor es temporal, la gloria es eterna."</p>
+          <p style="font-size:22px;font-family: 'Times New Roman', Times, serif; margin-top:20px;font-style: italic;text-align:start;margin-left: 275px;">-Lazar Angelov</p>
+        </div>
+        <div style="flex:1; text-align:right;">
+          <img style="border-radius: 10px; max-width:100%; height:auto;" src="https://images.unsplash.com/photo-1599058917212-d750089bc07e" alt="Portada">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Secciones de grupos musculares -->
+  <main>
+    <section id="chest" class="parallax group-section">
+      <div class="group-inner container">
+        <div class="group-card">
+          <h2>Pecho</h2>
+          <p>Desarrolla fuerza y tamaño con movimientos compuestos y de aislamiento.</p>
+          <button class="btn view-btn" data-group="chest">Ver ejercicios</button>
+        </div>
+      </div>
+    </section>
+    <section  id="back" class="parallax group-section back">
+      <div class="group-inner container">
+        <div class="group-card">
+          <h2>Espalda</h2>
+          <p>Trabaja dorsales, trapecios y cadena posterior para un físico equilibrado.</p>
+          <button class="btn view-btn" data-group="back">Ver ejercicios</button>
+        </div>
+      </div>
+    </section>
+    <section id="legs" class="parallax group-section legs">
+      <div class="group-inner container">
+        <div class="group-card">
+          <h2>Piernas</h2>
+          <p>Cuádriceps, isquiotibiales y gemelos — piernas poderosas comienzan aquí.</p>
+          <button class="btn view-btn" data-group="legs">Ver ejercicios</button>
+        </div>
+      </div>
+    </section>
+    <section id="shoulders" class="parallax group-section shoulders">
+      <div class="group-inner container">
+        <div class="group-card">
+          <h2>Hombros</h2>
+          <p>Desarrolla hombros redondos y estables con press y elevaciones enfocadas.</p>
+          <button class="btn view-btn" data-group="shoulders">Ver ejercicios</button>
+        </div>
+      </div>
+    </section>
+    <section id="biceps" class="parallax group-section biceps">
+      <div class="group-inner container">
+        <div class="group-card">
+          <h2>Bíceps</h2>
+          <p>Trabaja los brazos para fuerza en curls y desarrollo de pico muscular.</p>
+          <button class="btn view-btn" data-group="biceps">Ver ejercicios</button>
+        </div>
+      </div>
+    </section>
+    <section id="triceps" class="parallax group-section triceps">
+      <div class="group-inner container">
+        <div class="group-card">
+          <h2>Tríceps</h2>
+          <p>La fuerza de empuje y masa de brazos viene de tríceps fuertes.</p>
+          <button class="btn view-btn" data-group="triceps">Ver ejercicios</button>
+        </div>
+      </div>
+    </section>
+    <section id="abs" class="parallax group-section abs">
+      <div class="group-inner container">
+        <div class="group-card">
+          <h2>Abdomen</h2>
+          <p>Entrena el core para estabilidad y funcionalidad.</p>
+          <button class="btn view-btn" data-group="abs">Ver ejercicios</button>
+        </div>
+      </div>
+    </section>
+    <section id="glutes" class="parallax group-section glutes">
+      <div class="group-inner container">
+        <div class="group-card">
+          <h2>Glúteos</h2>
+          <p>Caderas fuertes mejoran rendimiento y estética.</p>
+          <button class="btn view-btn" data-group="glutes">Ver ejercicios</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="exercise-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+    <div class="modal-overlay" data-close="true"></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" aria-label="Cerrar modal" data-close="true">✕</button>
+      <header class="modal-header">
+        <h3 id="modal-title">Nombre del grupo</h3>
+        <p class="modal-sub">Selecciona un ejercicio para ver detalles</p>
+      </header>
+      <div class="modal-body">
+        <div class="exercises-grid" id="exercises-grid">
+          <!-- Cartas de ejercicios se inyectan con JS -->
+        </div>
+      </div>
+      <footer class="modal-footer">
+        <button class="btn btn-secondary" data-close="true">Cerrar</button>
+      </footer>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> IronFlow — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
